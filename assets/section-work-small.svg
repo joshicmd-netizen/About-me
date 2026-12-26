@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 64" width="620" height="64" role="img" aria-label="PROJECTS" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+<title>PROJECTS</title>
+<defs><pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.15" fill="#526080" opacity=".34"/></pattern>
+<radialGradient id="rose"><stop offset="0%" stop-color="#ff4b99" stop-opacity="0.32"/><stop offset="100%" stop-color="#ff4b99" stop-opacity="0"/></radialGradient><radialGradient id="blue"><stop offset="0%" stop-color="#28dbed" stop-opacity="0.21"/><stop offset="100%" stop-color="#28dbed" stop-opacity="0"/></radialGradient><radialGradient id="violet"><stop offset="0%" stop-color="#8245e9" stop-opacity="0.32"/><stop offset="100%" stop-color="#8245e9" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="haze" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<style>@keyframes pulse{0%,100%{opacity:.92}50%{opacity:.38}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-80}}
+@keyframes blink{50%{opacity:.08}}
+.pulse{animation:pulse 3.5s ease-in-out infinite}
+.flow{animation:flow 4s linear infinite}
+.blink{animation:blink 1.1s steps(1,end) infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M0 34L172 34" stroke="#7485a3" stroke-width="1" stroke-dasharray="5 5" opacity=".65"/><path d="M448 34L620 34" stroke="#7485a3" stroke-width="1" stroke-dasharray="5 5" opacity=".65"/><rect x="172" y="16" width="276" height="36" rx="5" fill="#0a1020" /><text x="310" y="41" font-size="21" fill="#ffb247" font-weight="700" text-anchor="middle" letter-spacing="1.6">[ 04 / PROJECTS ]</text><rect x="159" y="32" width="5" height="5" rx="0" fill="#ffb247" /><rect x="456" y="32" width="5" height="5" rx="0" fill="#ffb247" />
+</svg>
