@@ -1,102 +1,34 @@
-<!-- Joshi | Profile README. Keep the assets directory beside this file. -->
+<img src="assets/orbit.svg" width="100%" alt="Joshi · Student developer · Languages orbit a pixel cat inside an eclipse">
 
-<p align="center">
-  <a name="joshi-top"></a>
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/banner-small.svg">
-    <img width="100%" src="assets/banner.svg" alt="Joshi • Student developer">
-  </picture>
-</p>
+## Hey, I’m Joshi.
 
-<p align="center">
-  <img width="128" src="assets/companion.svg" alt="A pixel cat coding with headphones on">
-</p>
+I’m a student who likes taking apart everyday problems. Between physics, chemistry and maths, I build tools for my study desk and experiment with dark, cinematic UIs. I switch between Hindi and English, so I want my voice assistant to do that too.
 
-<p align="center">
-  <a href="#joshi-about"><img width="87" src="assets/go-about.svg" alt="About"></a>
-  <a href="#joshi-skills"><img width="95" src="assets/go-skills.svg" alt="Skills"></a>
-  <a href="#joshi-projects"><img width="111" src="assets/go-projects.svg" alt="Projects"></a>
-</p>
+**Learning** &nbsp; Python · SQL · JavaScript &nbsp; **Working with** &nbsp; pandas · Matplotlib · HTML · CSS
 
-<p align="center">
-  <strong>Hi, I’m Joshi.</strong> I build tools I want on my own desk.<br>
-  I’m working on <strong>PrepNest</strong> for revision and <strong>SIN</strong> for hands-free control of my PC.<br>
-  <em>Currently learning Python, SQL and JavaScript.</em>
-</p>
+[![Joshi’s Python profile with a 45-minute PrepNest focus session](assets/system.svg)](profile.py)
 
-<p align="center">
-  <a name="joshi-about"></a>
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/section-system-small.svg">
-    <img width="100%" src="assets/section-system.svg" alt="About me">
-  </picture>
-</p>
+## 02 / Projects
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/terminal-small.svg">
-    <img width="100%" src="assets/terminal.svg" alt="My Python profile. I study for 45 minutes, take a 15-minute break and then start another session.">
-  </picture>
-</p>
+<table>
+<tr><td width="50%"><a href="https://github.com/joshicmd-netizen/-SIN-AI"><img src="assets/project-0.svg" width="100%" alt="SIN — “Hey SIN, open my notes.” A hands-free shortcut for my Windows desktop."></a></td><td width="50%"><a href="https://github.com/joshicmd-netizen/-PC-System-Monitor"><img src="assets/project-1.svg" width="100%" alt="PC System Monitor — When a game stutters, what changed? I want to compare CPU load, memory and FPS."></a></td></tr>
+<tr><td width="50%"><img src="assets/project-2.svg" width="100%" alt="PrepNest — I study for 45 minutes and take 15 off. My notes and next chapter stay together."></td><td width="50%"><img src="assets/project-3.svg" width="100%" alt="IPL 2026 — Which team won the most matches? I counted wins in pandas and plotted the results."></td></tr>
+</table>
 
-<p align="center">
-  <a name="joshi-skills"></a>
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/section-map-small.svg">
-    <img width="100%" src="assets/section-map.svg" alt="Skill map">
-  </picture>
-</p>
+<details>
+<summary>Read project descriptions and links</summary>
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/orbits-small.svg">
-    <img width="100%" src="assets/orbits.svg" alt="PrepNest for study plans and note taking. SIN for voice commands and automation. IPL 2026 for data analysis and charts.">
-  </picture>
-</p>
+- **[SIN](https://github.com/joshicmd-netizen/-SIN-AI)** — “Hey SIN, open my notes.” That’s the kind of shortcut I want when my hands are busy and my desktop is a mess.
+- **[PC System Monitor](https://github.com/joshicmd-netizen/-PC-System-Monitor)** — I want to see what changes when a game starts to lag. I’d start by tracking CPU load, memory use and FPS.
+- **PrepNest** — I plan revision in 45-minute blocks with a 15-minute break. PrepNest keeps the next chapter and my notes together.
+- **IPL 2026** — I used pandas to count wins by team, then plotted the results with Matplotlib so I could compare teams at a glance.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/section-stack-small.svg">
-    <img width="100%" src="assets/section-stack.svg" alt="Core stack">
-  </picture>
-</p>
+</details>
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/stack-small.svg">
-    <img width="100%" src="assets/stack.svg" alt="What I’m learning and using. Python, SQL, JavaScript, HTML, CSS, UI design, pandas, Matplotlib, MySQL, GitHub, Windows and the terminal.">
-  </picture>
-</p>
+![Core stack including Python, SQL, JavaScript, HTML, CSS, UI design, pandas, Matplotlib, MySQL, GitHub, Windows and Terminal](assets/stack.svg)
 
-<p align="center">
-  <a name="joshi-projects"></a>
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/section-work-small.svg">
-    <img width="100%" src="assets/section-work.svg" alt="Projects">
-  </picture>
-</p>
+## Repos I’d like to build next
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/prepnest-small.svg">
-    <img width="100%" src="assets/prepnest.svg" alt="PrepNest • Study planner. I keep notes, exam dates and revision tasks together so I can pick my next chapter. Web app, Notes, Revision.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/sin-small.svg">
-    <img width="100%" src="assets/sin.svg" alt="SIN • Desktop assistant. I’m building a Windows assistant to open apps and set reminders with a voice command. Windows, Voice, Automation.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/ipl-small.svg">
-    <img width="100%" src="assets/ipl.svg" alt="IPL 2026 • Cricket analysis. I use Python to compare team results and plot how many matches each team won. Python, pandas, Matplotlib.">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="#joshi-top"><img width="122" src="assets/go-top.svg" alt="Back to top"></a>
-</p>
+- **frame-notes** — Log game settings and compare FPS across runs on the same laptop.
+- **query-quest** — Practise SQL on cricket data, with hints for WHERE and HAVING.
+- **ray-bench** — Drag an object across a lens and watch the image move in real time.
